@@ -1,0 +1,14 @@
+{
+  "invoice_number": "INV-2026-001",
+  "seller_gstin": "29ABCDE1234F1Z5",
+  "buyer_gstin": "33XYZAB9876C1Z2",
+  "invoice_date": "2026-05-01",
+  "grand_total": 17700.0,
+  "irn_hash": "sample_hash_generated_by_application",
+  "tax_summary": {
+    "taxable_value": 15000.0,
+    "cgst": 1350.0,
+    "sgst": 1350.0,
+    "igst": 0.0
+  }
+}
